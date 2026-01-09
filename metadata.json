@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Apper - AI App Generator",
+  "description": "Create, preview, and publish standalone HTML applications instantly using AI. No login required.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
